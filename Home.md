@@ -54,6 +54,19 @@ You need a couple of things to get this working:
     This must contain the `JSS_URL`, `API_USERNAME` and `API_PASSWORD` keys in the same format as an AutoPkg
     preferences file.
 
+- For complete reporting, the API user will need at least Read privileges on the following on top of the API permissions set for JSSImporter:
+  - Computers
+  - Configurations
+  - eBooks
+  - macOS Configuration Profiles
+  - Mobile Devices
+  - Mobile Device Apps
+  - Mobile Device Configuration Profiles
+  - Printers
+  - Provisioning Profiles
+  - Smart Mobile Device Groups
+  - Static Mobile Device Groups
+
 Spruce will use file specified in a `--prefs` option first. If none exists, it will try to use the AutoPkg preferences. If they don't exist, it will try to use the `python-jss` preferences.
 
 ## XML Input File Format for `--remove`
