@@ -54,7 +54,7 @@ You need a couple of things to get this working:
     This must contain the `JSS_URL`, `API_USERNAME` and `API_PASSWORD` keys in the same format as an AutoPkg
     preferences file.
 
-- For complete reporting, the API user will need at least Read privileges on the following on top of the API permissions set for JSSImporter:
+- For complete reporting, the API user will need at least Read privileges on the following ([along with the required API permissions for JSSImporter](https://github.com/jssimporter/JSSImporter/wiki/Installation-and-Setup#creating-an-api-user)):
   - Computers
   - Configurations
   - eBooks
