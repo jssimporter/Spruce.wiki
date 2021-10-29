@@ -1,7 +1,16 @@
 # Spruce
+
 Over time, and, especially with the use of AutoPkg, your Jamf Pro server has probably
 accumulated some cruft: piles of test scripts and out-of-date Chrome updates,
 for example. Spruce looks for objects on your Jamf Pro server which have no current usage, are out of date, or are otherwise "crufty".
+
+## Important Deprecation Notice
+
+Spruce is deprecated. I believe it is still working in conjunction with the AutoPkg python, but it is no longer maintained. That means that as the Jamf API evolves, it can mean that not all items are identified, or too many items are identified, or the tool stops working completely. I recommend that you take a look at [BIG-RAT's "Prune" tool](https://github.com/BIG-RAT/Prune) instead.
+
+If you wish to contribute PRs to this project to keep it alive, you are very welcome; I will certainly consider them
+
+- _Graham Pugh, 2021-10-29_
 
 ## Usage
 - Simply running Spruce with no arguments like this runs _all_ of the reports.: 
